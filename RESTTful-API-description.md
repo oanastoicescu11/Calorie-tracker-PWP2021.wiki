@@ -204,12 +204,14 @@ The functionalities include:
 <li>Calculating the estimated time until weight goal is reached, and recommended average calorie intake per day.
 <li>Users are able to record and store their weight progress.
 
-<li>Food diary:
+Food diary:
+
 <li>Recording foods with quantities, calories and macros, and saving them in the database.
 <li>Retrieving entries from the database, and combining them to create recipes.
 <li>Meal planning.
 
-<li>Activity diary:
+Activity diary:
+
 <li>Recording sports or activities and related calorie consumption.
 <li>Choosing the intensity level.
 <li>Dashboard.
@@ -221,7 +223,7 @@ The food data and activity data becomes globally available to all users, unless 
 
 <strong>Client 2: Health/activity monitoring app (for elderly home)</strong>
 
-<li>Functionalities:
+Functionalities:
 
 <li>Healthcare personnel profiles with authentication.
 <li>Creating patient profiles with measurements.
