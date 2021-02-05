@@ -97,7 +97,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 ---
 
 :pencil2: *Write here your description*
-The Calorie Tracker Web API is simple and powerful functions to record, track and observe individuals eating habits, daily activity, and their impact on body weight. API understand food as portions consisting of macros and weight. Activity is a general activity, and in this form provides the freedom for the clients to define their own set of activities based on their desired configuration. The API is specialized in calorie tracking, with an added activity tracker to provide interesting correlations in the recorded data. In the future, this API might consume a larger database of foods for clients to search portions suitable for their needs.
+<li>The Calorie Tracker Web API is simple and powerful functions to record, track and observe individuals eating habits, daily activity, and their impact on body weight. API understand food as portions consisting of macros and weight. Activity is a general activity, and in this form provides the freedom for the clients to define their own set of activities based on their desired configuration. The API is specialized in calorie tracking, with an added activity tracker to provide interesting correlations in the recorded data. In the future, this API might consume a larger database of foods for clients to search portions suitable for their needs.
 
 The API supports individual and general use cases. Individual use cases utilize the user data and are private for the user. General use cases may share the same data for all the users of the API. For example, bodyweight or calorie consumption data are private but portion definitions with their macro contents can be public for all the users. 
 
