@@ -58,7 +58,15 @@ A really short version of an overview for the RESTful Web API could be:
 
 <em>“The discussion forum Web API offers different functionalities to structure non-real-time conversations among the people of a group about topics they are interested in certain topic. Messages are grouped in Threads, that at the same time are grouped in Topics. The messages are accessible to anyone, but posts can only be created by providing credentials of a registered user [...] Clients using this service may implement applications similar to [...]“</em>
 
+----
+
+The Calorie Tracker Web API is simple and powerful functions to record, track and observe individuals eating habits, daily activity, and their impact on body weight. API understand food as portions consisting of macros and weight. Activity is a general activity, and in this form provides the freedom for the clients to define their own set of activities based on their desired configuration. The API is specialized in calorie tracking, with an added activity tracker to provide interesting correlations in the recorded data. In the future, this API might consume a larger database of foods for clients to search portions suitable for their needs.
+
+The API supports individual and general use cases. Individual use cases utilize the user data and are private for the user. General use cases may share the same data for all the users of the API. For example, bodyweight or calorie consumption data are private but portion definitions with their macro contents can be public for all the users. 
+
 A white label calorie tracker Web API would be beneficial for different kinds of use cases. A focus on simplicity and multipurpose offers possibilities in private and commercial use cases. A hobbyist could effortlessly write a simple tracker with her personal focus areas and use the Web API as a specialized database, with an easy deployment mechanism (e.g. Docker). An example of a corporate use case would be a senior home with calorie- and macro consumption tracking needs for taking care of the seniors. What makes the API interesting is the possibility to get relational data between a person's food consumption, person's activity, and person's weight. Approximations of the current weight gain or loss rates are also easily retrievable via this Web API.
+
+----
 
 Remember: The general description IS NOT just a description of the functionality. Try to market your API to potential customers.
 
