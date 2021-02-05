@@ -276,6 +276,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 :pencil2: *Write here your text*
+
 The FatSecret platform REST API is a food database that contains detailed food information with nutrition values. FatSecret provides a REST and a Javascript API.  It allows developers to integrate detailed information about various foods into websites and apps. It contains food info such as macros, vitamins and minerals, calcium, sugars etc.
 An example of a client that uses the Fatsecret API, besides many weight loss/nutrition trackers similar to the one in this project, is the Menumatch game that provides the user with a nutrition label and a choice of two foods, and asks which one the label belongs to.
 
