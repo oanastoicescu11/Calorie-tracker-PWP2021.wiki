@@ -60,11 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ----
 
-The Calorie Tracker Web API is simple and powerful functions to record, track and observe individuals eating habits, daily activity, and their impact on body weight. API understand food as portions consisting of macros and weight. Activity is a general activity, and in this form provides the freedom for the clients to define their own set of activities based on their desired configuration. The API is specialized in calorie tracking, with an added activity tracker to provide interesting correlations in the recorded data. In the future, this API might consume a larger database of foods for clients to search portions suitable for their needs.
 
-The API supports individual and general use cases. Individual use cases utilize the user data and are private for the user. General use cases may share the same data for all the users of the API. For example, bodyweight or calorie consumption data are private but portion definitions with their macro contents can be public for all the users. 
-
-A white label calorie tracker Web API would be beneficial for different kinds of use cases. A focus on simplicity and multipurpose offers possibilities in private and commercial use cases. A hobbyist could effortlessly write a simple tracker with her personal focus areas and use the Web API as a specialized database, with an easy deployment mechanism (e.g. Docker). An example of a corporate use case would be a senior home with calorie- and macro consumption tracking needs for taking care of the seniors. What makes the API interesting is the possibility to get relational data between a person's food consumption, person's activity, and person's weight. Approximations of the current weight gain or loss rates are also easily retrievable via this Web API.
 
 ----
 
@@ -101,6 +97,11 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 ---
 
 :pencil2: *Write here your description*
+The Calorie Tracker Web API is simple and powerful functions to record, track and observe individuals eating habits, daily activity, and their impact on body weight. API understand food as portions consisting of macros and weight. Activity is a general activity, and in this form provides the freedom for the clients to define their own set of activities based on their desired configuration. The API is specialized in calorie tracking, with an added activity tracker to provide interesting correlations in the recorded data. In the future, this API might consume a larger database of foods for clients to search portions suitable for their needs.
+
+The API supports individual and general use cases. Individual use cases utilize the user data and are private for the user. General use cases may share the same data for all the users of the API. For example, bodyweight or calorie consumption data are private but portion definitions with their macro contents can be public for all the users. 
+
+A white label calorie tracker Web API would be beneficial for different kinds of use cases. A focus on simplicity and multipurpose offers possibilities in private and commercial use cases. A hobbyist could effortlessly write a simple tracker with her personal focus areas and use the Web API as a specialized database, with an easy deployment mechanism (e.g. Docker). An example of a corporate use case would be a senior home with calorie- and macro consumption tracking needs for taking care of the seniors. What makes the API interesting is the possibility to get relational data between a person's food consumption, person's activity, and person's weight. Approximations of the current weight gain or loss rates are also easily retrievable via this Web API.
 
 ## Main concepts and relations
 ---
@@ -193,39 +194,41 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 Weight tracker API clients:
 
-Client 1: Fitness/weight loss app:
+<strong>Client 1: Fitness/weight loss app:</strong>
 
 The functionalities include:
 
-User profiles: Creating user profiles with measurements: height, weight, age, sex, weight goals, activity level.
-Personalized weight loss/gain plan for the user according to their stats.
-Calculating the estimated time until weight goal is reached, and recommended average calorie intake per day.
-Users are able to record and store their weight progress.
-Food diary:
-Recording foods with quantities, calories and macros, and saving them in the database.
-Retrieving entries from the database, and combining them to create recipes.
-Meal planning.
-Activity diary:
-Recording sports or activities and related calorie consumption.
-Choosing the intensity level.
-Dashboard.
-Provides statistics and graphs related to weight progression over time, calorie consumption and macros consumed over time, plots relationship between weight and calorie/macro amounts.
+<li>User profiles: Creating user profiles with measurements: height, weight, age, sex, weight goals, activity level.
+<li>Personalized weight loss/gain plan for the user according to their stats.
+<li>Calculating the estimated time until weight goal is reached, and recommended average calorie intake per day.
+<li>Users are able to record and store their weight progress.
+
+<li>Food diary:
+<li>Recording foods with quantities, calories and macros, and saving them in the database.
+<li>Retrieving entries from the database, and combining them to create recipes.
+<li>Meal planning.
+
+<li>Activity diary:
+<li>Recording sports or activities and related calorie consumption.
+<li>Choosing the intensity level.
+<li>Dashboard.
+<li>Provides statistics and graphs related to weight progression over time, calorie consumption and macros consumed over time, plots relationship between weight and calorie/macro amounts.
 
 The client retrieves the data from the user id and makes predictions of estimated time until the weight goal is reached, according to stats. Each time weight is recorded, estimated time and recommended daily calorie intake are recalculated, and graphs are updated to include the latest entries. 
 
 The food data and activity data becomes globally available to all users, unless the user chooses the option “private”. In that case, the food entry will be available only to that specific user.
 
-Client 2: Health/activity monitoring app (for elderly home)
+<strong>Client 2: Health/activity monitoring app (for elderly home)</strong>
 
-Functionalities:
+<li>Functionalities:
 
-Healthcare personnel profiles with authentication.
-Creating patient profiles with measurements.
-Setting activity goals or weight goals for patients.
-Users are able to record and store their patient’s weight/activity levels.
-Similar functionalities as the weight loss app, but the authenticated user (aka healthcare personnel) is able to visualize, record, and set plans for a number of patients.
+<li>Healthcare personnel profiles with authentication.
+<li>Creating patient profiles with measurements.
+<li>Setting activity goals or weight goals for patients.
+<li>Users are able to record and store their patient’s weight/activity levels.
+<li>Similar functionalities as the weight loss app, but the authenticated user (aka healthcare personnel) is able to visualize, record, and set plans for a number of patients.
 
-Client 3: Population nutrition and activity analysis
+<strong>Client 3: Population nutrition and activity analysis</strong>
 
 Client is able to retrieve food and activity data and compute population summaries and visualizations for analysis. For example: Studying the activity level in different age groups, Compare protein intake male vs female, etc.
 
