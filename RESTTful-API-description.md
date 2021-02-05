@@ -219,7 +219,7 @@ Activity diary:
 
 The client retrieves the data from the user id and makes predictions of estimated time until the weight goal is reached, according to stats. Each time weight is recorded, estimated time and recommended daily calorie intake are recalculated, and graphs are updated to include the latest entries. 
 
-The food data and activity data becomes globally available to all users, unless the user chooses the option “private”. In that case, the food entry will be available only to that specific user.
+The food data and activity data becomes globally available to all users, unless the user chooses the option “private”. In that case, the entry will be available only to that specific user.
 
 <strong>Client 2: Health/activity monitoring app (for elderly home)</strong>
 
