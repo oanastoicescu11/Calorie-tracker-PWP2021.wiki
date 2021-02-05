@@ -191,6 +191,38 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 :pencil2: *Write here your text*
 
+Weight tracker API clients:
+Client 1: Fitness/weight loss app:
+The functionalities include:
+User profiles
+Creating user profiles with measurements: height, weight, age, sex, weight goals, activity level.
+Personalized weight loss/gain plan for the user according to their stats
+Calculating the estimated time until weight goal is reached, and recommended average calorie intake per day
+Users are able to record and store their weight progress.
+Food diary
+Recording foods with quantities, calories and macros, and saving them in the database.
+Retrieving entries from the database, and combining them to create recipes.
+Meal planning
+Activity diary
+Recording sports or activities and related calorie consumption
+Choosing the intensity level
+Dashboard
+Provides statistics and graphs related to weight progression over time, calorie consumption and macros consumed over time, plots relationship between weight and calorie/macro amounts.
+
+The client retrieves the data from the user id and makes predictions of estimated time until the weight goal is reached, according to stats. Each time weight is recorded, estimated time and recommended daily calorie intake are recalculated, and graphs are updated to include the latest entries. 
+
+The food data and activity data becomes globally available to all users, unless the user chooses the option “private”. In that case, the food entry will be available only to that specific user.
+
+Client 2: Health/activity monitoring app (for elderly home)
+Functionalities:
+Healthcare personnel profiles with authentication.
+Creating patient profiles with measurements.
+Setting activity goals or weight goals for patients.
+Users are able to record and store their patient’s weight/activity levels.
+Similar functionalities as the weight loss app, but the authenticated user (aka healthcare personnel) is able to visualize, record, and set plans for a number of patients.
+
+Client 3: Population nutrition and activity analysis
+Client is able to retrieve food and activity data and compute population summaries and visualizations for analysis. For example: Studying the activity level in different age groups, Compare protein intake male vs female, etc.
 
 
 ## Related work
