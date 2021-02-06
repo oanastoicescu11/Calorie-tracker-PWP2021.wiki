@@ -152,6 +152,31 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: *Write here your text and draw the diagram*
 
+The Calorie Tracker Web API is simple and powerful functions to record, track and observe individuals’ eating habits, daily activity, and their impact on body weight. API
+
+A portion is either a plain food ingredient such as Granny Smith Green Apple or Valio Valiojogurtti Mansikka, or composition of the previous. For example "Morning Yogurt" could be 2 parts (per weight) of Yoghourt and 1 part of a banana.
+
+All portions have macros defined as % of weight: protein, carbs, fat, and alcohol.
+
+The portion may have density optionally defined when appropriate. For example, plain oatmeal might be easier to measure in volume rather than in weight.
+
+The meal is a collection of portions with a defined weight for each item. The meal can be recorded consumed meal or a predefined planned meal. The meal can also be used as a template in meal planning.
+
+Body weight is a simple record of body weight measurement with a date and time.
+
+Activity is a generalization for any activity consuming energy. The activity consists of intensity and duration, with optional additional properties. An example of an additional property: Speed.
+
+Intensity is a rate of energy consumption per time spent in the Activity.
+
+Example activity: "Running"
+ - duration: 60 minutes
+ - intensity: 650 kcal (per hour)
+ - optional:
+        speed: 7:00 km/min
+
+
+All units used in the API are SI metrics. (cal, grams, meters, liters)
+
 
 
 ## API uses
