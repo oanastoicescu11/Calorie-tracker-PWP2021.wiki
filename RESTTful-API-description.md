@@ -323,8 +323,12 @@ U.S. Government managed API for food ingredient database. Traditional REST API, 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Topic    |    Oana    |       0,5 h      |
+|Topic    |    Juha    |       1,75 h     |
+|Requirements| Oana    |       3 h        |
+|Requirements| Juha    |       2 h        |
+|PM       |    Oana    |       3,25 h     |
+|PM       |    Phong   |       1 h        |
+|PM       |    Juha    |       3,25 h     |
+|Api Desc |    Oana    |       2 h        |
+|Api Desc |    Juha    |       5 h        |
