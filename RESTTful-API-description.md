@@ -152,6 +152,8 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: *Write here your text and draw the diagram*
 
+<img src="diagrams/main-concepts.png"></img>
+
 The Calorie Tracker Web API is simple and powerful functions to record, track and observe individuals’ eating habits, daily activity, and their impact on body weight. API
 
 A portion is either a plain food ingredient such as Granny Smith Green Apple or Valio Valiojogurtti Mansikka, or composition of the previous. For example "Morning Yogurt" could be 2 parts (per weight) of Yoghourt and 1 part of a banana.
