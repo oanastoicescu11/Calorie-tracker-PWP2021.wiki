@@ -330,5 +330,5 @@ U.S. Government managed API for food ingredient database. Traditional REST API, 
 |PM       |    Oana    |       3,25 h     |
 |PM       |    Phong   |       1 h        |
 |PM       |    Juha    |       3,25 h     |
-|Api Desc |    Oana    |       2 h        |
+|Api Desc |    Oana    |       3 h        |
 |Api Desc |    Juha    |       5 h        |
