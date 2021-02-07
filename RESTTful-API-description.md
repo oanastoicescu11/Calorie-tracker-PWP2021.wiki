@@ -100,7 +100,9 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 The Calorie Tracker Web API provides simple and powerful functions to record, track and observe individuals eating habits, daily activity, and their impact on body weight. API understand food as portions consisting of macros and weight. API also provides functions to track person's activity on a general level, which in this form provides the freedom for the clients to define their own set of activities based on their desired configuration. The API is specialized in calorie tracking, with an added activity tracker to provide interesting correlations in the recorded data. In the future, this API might consume a larger database of foods for clients to search portions suitable for their needs.
 
-The API supports individual and general use cases. Individual use cases utilize the user data and are private for the user. General use cases may share the same data for all the users of the API. For example, body weight or calorie consumption data are private but portion definitions with their macro contents can be public for all the users. 
+The API supports individual and general use cases. Individual use cases utilize the user data and are private for the user. General use cases may share the same data for all the users of the API. For example, body weight or calorie consumption data are private but portion definitions with their macro contents can be public for all the users.
+
+API supports person records tracked by person ID, however user management and along person details (such as email, username, name, address and other personal information is left outside of the API's domain). For a single user solution for a hobbyist programmer, we would recommend using a fixed person ID for the API calls required. 
 
 A white label calorie tracker Web API would be beneficial for different kinds of use cases. A focus on simplicity and multipurpose offers possibilities in private and commercial use cases. A hobbyist could effortlessly write a simple tracker with her personal focus areas and use the Web API as a specialized database, with an easy deployment mechanism (e.g. Docker). An example of a corporate use case would be a senior home with calorie- and macro consumption tracking needs for taking care of the seniors. What makes the API interesting is the possibility to get relational data between a person's food consumption, person's activity, and person's weight. Approximations of the current weight gain or loss rates are also easily retrievable via this Web API.
 
@@ -162,19 +164,22 @@ All portions have macros defined as % of weight: protein, carbs, fat, and alcoho
 
 The portion may have density optionally defined when appropriate. For example, plain oatmeal might be easier to measure in volume rather than in weight.
 
-The meal is a collection of portions with a defined weight for each item. The meal can be recorded consumed meal or a predefined planned meal. The meal can also be used as a template in meal planning.
+The meal is a collection of portions with a defined weight for each item. The meal can be recorded consumed meal or a predefined planned meal. The meal can also be used as a template in meal planning. A consumed or planned meal requires a person ID for reference.
 
-Body weight is a simple record of body weight measurement with a date and time.
+Body weight is a simple record of body weight measurement with date, time and person ID.
 
 Activity is a generalization for any activity consuming energy. The activity consists of intensity and duration, with optional additional properties. An example of an additional property: Speed.
 
+Activity record is a realization of Activity with added duration, person ID and date and time.
+
 Intensity is a rate of energy consumption per time spent in the Activity.
 
-Example activity: "Running"
+Example activity record: "Running"
  - duration: 60 minutes
  - intensity: 650 kcal (per hour)
  - optional:
         speed: 7:00 km/min
+ - personId: 12345
 
 Report(s) are summaries and aggregations of interesting data collected over a given period.
 
@@ -227,7 +232,7 @@ Weight tracker API clients:
 
 The functionalities include:
 
-<li>User profiles: Creating user profiles with measurements: height, weight, age, sex, weight goals, activity level.
+<li>User profiles: Creating user profiles with measurements: height, weight, age, sex, weight goals, activity level. (client, cookie or another API for user management)
 <li>Personalized weight loss/gain plan for the user according to their stats.
 <li>Calculating the estimated time until weight goal is reached, and recommended average calorie intake per day.
 <li>Users are able to record and store their weight progress.
