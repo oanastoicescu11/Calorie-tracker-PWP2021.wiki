@@ -176,6 +176,7 @@ Example activity: "Running"
  - optional:
         speed: 7:00 km/min
 
+Report(s) are summaries and aggregations of interesting data collected over a given period.
 
 All units used in the API are SI metrics. (cal, grams, meters, liters)
 
