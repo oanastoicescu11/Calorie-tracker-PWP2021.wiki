@@ -233,41 +233,43 @@ Weight tracker API clients:
 The functionalities include:
 
 <li>User profiles: Creating user profiles with measurements: height, weight, age, sex, weight goals, activity level. (client, cookie or another API for user management)
-<li>Personalized weight loss/gain plan for the user according to their stats.
-<li>Calculating the estimated time until weight goal is reached, and recommended average calorie intake per day.
-<li>Users are able to record and store their weight progress.
+<li>Personalized weight loss/gain plan for the user according to their stats. (client built in + records retrieved through the API)
+<li>Calculating the estimated time until weight goal is reached, and recommended average calorie intake per day. (client built in)
+<li>Users are able to record and store their weight progress. (via the API)
 
 Food diary:
 
-<li>Recording foods with quantities, calories and macros, and saving them in the database.
-<li>Retrieving entries from the database, and combining them to create recipes.
-<li>Meal planning.
+<li>Recording foods with quantities, calories and macros, and saving them in the database. (via the API)
+<li>Retrieving entries from the database, and combining them to create recipes. (via the API)
+<li>Meal planning. (via the API)
 
 Activity diary:
 
-<li>Recording sports or activities and related calorie consumption.
-<li>Choosing the intensity level.
-<li>Dashboard.
-<li>Provides statistics and graphs related to weight progression over time, calorie consumption and macros consumed over time, plots relationship between weight and calorie/macro amounts.
+<li>Recording sports or activities and related calorie consumption. (via the API)
+<li>Choosing the intensity level. (built in client, or individual activities over the API)
+<li>Dashboard. ( client built-in presentation, according to the data retrieved through the API)
+<li>Provides statistics and graphs related to weight progression over time, calorie consumption and macros consumed over time, plots relationship between weight and calorie/macro amounts. (via the API)
 
-The client retrieves the data from the user id and makes predictions of estimated time until the weight goal is reached, according to stats. Each time weight is recorded, estimated time and recommended daily calorie intake are recalculated, and graphs are updated to include the latest entries. 
+The client retrieves the data based on the person ID and makes predictions of estimated time until the weight goal is reached (client built-in), according to stats (API). Each time weight is recorded, estimated time and recommended daily calorie intake are recalculated, and graphs are updated to include the latest entries.
 
-The food data and activity data becomes globally available to all users, unless the user chooses the option “private”. In that case, the entry will be available only to that specific user.
+The food data and activity data becomes globally available to all users, unless the user chooses the option “private”. In that case, the entry will be available only to that specific user. (thorough the API)
+
 
 <strong>Client 2: Health/activity monitoring app (for elderly home)</strong>
 
 Functionalities:
 
-<li>Healthcare personnel profiles with authentication.
-<li>Creating patient profiles with measurements.
-<li>Setting activity goals or weight goals for patients.
-<li>Users are able to record and store their patient’s weight/activity levels.
+<li>Healthcare personnel profiles with authentication. (profiles and authentication left for client implementation)
+<li>Creating patient profiles with measurements. (client implementation)
+<li>Setting activity goals or weight goals for patients.is (client implementation)
+<li>Users are able to record and store their patient’s weight/activity levels. (via the API)
 <li>Similar functionalities as the weight loss app, but the authenticated user (aka healthcare personnel) is able to visualize, record, and set plans for a number of patients.
 
 <strong>Client 3: Population nutrition and activity analysis</strong>
 
 Client is able to retrieve food and activity data and compute population summaries and visualizations for analysis. For example: Studying the activity level in different age groups, Compare protein intake male vs female, etc.
-
+ * Food and activity records can be fetched through the API based on person ID.
+   -- person management along person details requires integration against another API supporting ID based person identification.
 
 ## Related work
 ---
