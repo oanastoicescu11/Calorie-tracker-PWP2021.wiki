@@ -109,12 +109,21 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
+Table Person
+
+Person Entity models different persons who's activity/calorie consumption/body weight is being tracked.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|||||| 
 ||||||| 
 ||||||| 
-||||||| 
+
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|String(128)|Unique|Primary key, String(128)||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
