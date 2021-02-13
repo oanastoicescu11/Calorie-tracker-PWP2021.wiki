@@ -116,10 +116,20 @@ Person Entity models different persons who's activity/calorie consumption/body w
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|||||| 
-||||||| 
-||||||| 
+|id|String(128)|Unique|Primary key, String(128)|| 
 
+
+Table PersonActivity
+
+PersonActivity Entity models maps each Person's conducted activity to the Person entities. N-to-M cardinality.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|personID|String(128)|Nullable=False|Foreign key, String(128)|Person.id| 
+|activityID|String(128)|Nullable=False|Foreign key, String(128)|Activity.id|
+|duration|Integer|Nullable=False|Duration of the conducted Activity|Duration in seconds|| 
+|timestamp|Date|Nullable=False|Start of the exercise|ISO formatted timestamp||
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
