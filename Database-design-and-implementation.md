@@ -138,7 +138,7 @@ Activity Entity model - different activities and their energy expenditure per ho
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|activityID|String(128)|Nullable=False||Primary key, String(128)|Unique||| 
+|activityID|String(128)|Nullable=False|Primary key, String(128)|Unique||| 
 |intensity|Integer|Nullable=False|Energy expenditure of the conducted activity|energy in kcal/hour|
 |name|String(128)|Nullable=True|Activity name(optional?)||| 
 |desc|String(128)|Nullable=True|textual description of the activity (optional)||| 
