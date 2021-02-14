@@ -155,6 +155,28 @@ PersonMeal Entity models maps each Person's consumed meal to the Person entities
 |amount|Integer|Nullable=False|Number of servings of the meal|Duration in seconds|| 
 |timestamp|Date|Nullable=False|Start of the exercise|ISO formatted timestamp||
 
+Table Meal
+
+Meal Entity model - different meals.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|String(128)|Nullable=False|Primary key, String(128)|Unique||| 
+|servings|Integer|Nullable=False|Number of servings in the meal||
+|name|String(128)|Nullable=True|Name of the meal|optional(?)|
+|desc|String(128)|Nullable=True|textual description of the meal |optional|| 
+
+Table MealPortion
+
+MealPortion Entity models maps each Meal's relaitonship to Portions. 1-to-M cardinality.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|portionID|String(128)|Nullable=False|Foreign key, String(128)|Portion.id| 
+|mealID|String(128)|Nullable=False|Foreign key, String(128)|Meal.id|
+|qty|Float|Nullable=False|Quantity of portion| grams or ml || 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
