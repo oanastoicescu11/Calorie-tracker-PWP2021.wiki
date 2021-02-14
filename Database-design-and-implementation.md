@@ -152,7 +152,7 @@ PersonMeal Entity models maps each Person's consumed meal to the Person entities
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |personID|String(128)|Nullable=False|Foreign key, String(128)||Person.id| 
 |mealID|String(128)|Nullable=False|Foreign key, String(128)||Meal.id|
-|amount|Integer|Nullable=False|Number of servings of the meal/qty of portion||| 
+|amount|Float|Nullable=False|Number of servings of the meal/qty of portion||| 
 |timestamp|Date|Nullable=False|Time of the consumption|ISO formatted timestamp||
 
 Table Meal
@@ -163,7 +163,7 @@ Meal Entity model - different meals.
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|String(128)|Nullable=False|Primary key, String(128)|Unique||| 
-|servings|Integer|Nullable=False|Number of servings in the meal||
+|servings|Float|Nullable=False|Number of servings in the meal||
 |name|String(128)|Nullable=True|Name of the meal|optional(?)|
 |desc|String(128)|Nullable=True|textual description of the meal |optional|| 
 
