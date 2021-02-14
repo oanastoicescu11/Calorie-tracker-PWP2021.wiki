@@ -131,6 +131,20 @@ PersonActivity Entity models maps each Person's conducted activity to the Person
 |duration|Integer|Nullable=False|Duration of the conducted Activity|Duration in seconds|| 
 |timestamp|Date|Nullable=False|Start of the exercise|ISO formatted timestamp||
 
+Table Activity
+
+Activity Entity model - different activities and their energy expenditure per hour.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|activityID|String(128)|Nullable=False|Unique|Primary key, String(128)|| 
+|intensity|Integer|Nullable=False|Energy expenditure of the conducted activity|energy in kcal/hour|
+|name|String(128)|Nullable=True|Activity name(optional?)||| 
+|desc|String(128)|Nullable=True|textual description of the activity (optional)||| 
+
+
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|String(128)|Unique|Primary key, String(128)||
