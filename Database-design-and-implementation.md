@@ -138,11 +138,22 @@ Activity Entity model - different activities and their energy expenditure per ho
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|activityID|String(128)|Nullable=False|Primary key, String(128)|Unique||| 
+|id|String(128)|Nullable=False|Primary key, String(128)|Unique||| 
 |intensity|Integer|Nullable=False|Energy expenditure of the conducted activity|energy in kcal/hour|
 |name|String(128)|Nullable=True|Activity name(optional?)||| 
 |desc|String(128)|Nullable=True|textual description of the activity (optional)||| 
 
+Table PersonMeal
+
+PersonMeal Entity models maps each Person's consumed meal to the Person entities. N-to-M cardinality.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|personID|String(128)|Nullable=False|Foreign key, String(128)|Person.id| 
+|mealID|String(128)|Nullable=False|Foreign key, String(128)|Meal.id|
+|amount|Integer|Nullable=False|Number of servings of the meal|Duration in seconds|| 
+|timestamp|Date|Nullable=False|Start of the exercise|ISO formatted timestamp||
 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
