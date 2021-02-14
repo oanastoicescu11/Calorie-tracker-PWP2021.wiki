@@ -126,8 +126,8 @@ PersonActivity Entity models maps each Person's conducted activity to the Person
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|personID|String(128)|Nullable=False|Foreign key, String(128)|Person.id| 
-|activityID|String(128)|Nullable=False|Foreign key, String(128)|Activity.id|
+|personID|String(128)|Nullable=False|Foreign key, String(128)||Person.id| 
+|activityID|String(128)|Nullable=False|Foreign key, String(128)||Activity.id|
 |duration|Integer|Nullable=False|Duration of the conducted Activity|Duration in seconds|| 
 |timestamp|Date|Nullable=False|Start of the exercise|ISO formatted timestamp||
 
@@ -150,8 +150,8 @@ PersonMeal Entity models maps each Person's consumed meal to the Person entities
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|personID|String(128)|Nullable=False|Foreign key, String(128)|Person.id| 
-|mealID|String(128)|Nullable=False|Foreign key, String(128)|Meal.id|
+|personID|String(128)|Nullable=False|Foreign key, String(128)||Person.id| 
+|mealID|String(128)|Nullable=False|Foreign key, String(128)||Meal.id|
 |amount|Integer|Nullable=False|Number of servings of the meal|Duration in seconds|| 
 |timestamp|Date|Nullable=False|Start of the exercise|ISO formatted timestamp||
 
@@ -174,8 +174,8 @@ MealPortion Entity models maps each Meal's relaitonship to Portions. 1-to-M card
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|portionID|String(128)|Nullable=False|Foreign key, String(128)|Portion.id| 
-|mealID|String(128)|Nullable=False|Foreign key, String(128)|Meal.id|
+|portionID|String(128)|Nullable=False|Foreign key, String(128)||Portion.id| 
+|mealID|String(128)|Nullable=False|Foreign key, String(128)||Meal.id|
 |qty|Float|Nullable=False|Quantity of portion| grams or ml || 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
