@@ -164,8 +164,8 @@ Meal Entity model - different meals.
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|String(128)|Nullable=False|Primary key, String(128)|Unique||| 
 |servings|Float|Nullable=False|Number of servings in the meal||
-|name|String(128)|Nullable=True|Name of the meal|optional(?)|
-|desc|String(128)|Nullable=True|textual description of the meal |optional|| 
+|name|String(128)|Nullable=False|Name of the meal|optional(?)|
+|description|String(8*1024)|Nullable=True|textual description of the meal |optional|| 
 
 Table MealPortion
 
