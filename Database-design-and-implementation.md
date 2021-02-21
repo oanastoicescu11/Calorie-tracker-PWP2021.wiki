@@ -127,8 +127,8 @@ Table ActivityRecord
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |person_id|String(128)|Not null string value|Primary key and Foreign key on Person. |set (person_id, activity_id, timestamp) has to be unique|Person.id| 
 |activity_id|String(128)|Not null string value|Primary key and Foreign key on Activity. |set (person_id, activity_id, timestamp) has to be unique|Activity.id| 
-|duration|Integer|Nullable=False|Duration of the conducted Activity|Duration in seconds|| 
-|timestamp|Date|Nullable=False|Start of the exercise|ISO formatted timestamp||
+|duration|Integer|Positive Integer value|Duration of the conducted in Activity in seconds|Not Null, value >= 0|| 
+|timestamp|DateTime|ISO formatted timestamp|Start of the exercise. Primary Key|set (person_id, activity_id, timestamp) has to be unique||
 
 Table Activity
 
