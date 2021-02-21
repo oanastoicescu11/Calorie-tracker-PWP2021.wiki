@@ -315,7 +315,7 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Meal and MealRecord models, documentation and tests|Oana Stoicescu|10 h| 
-|MealPortion table documentation|Oana Stoicescu|0.5 h| 
+|MealPortion, Activity table documentation|Oana Stoicescu|0.5 h| 
 |||| 
 |||| 
 |||| 
