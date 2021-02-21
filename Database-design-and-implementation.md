@@ -137,7 +137,7 @@ Table Activity
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|String(128)|Nullable=False|Primary key, String(128)|Unique||| 
 |intensity|Integer|Positive Integer value|Energy expenditure of the conducted activity. Energy in kcal/hour|Not null|
-|name|String(128)|String value,max length=128|Activity name||| 
+|name|String(128)|String value,max length=128|Activity name|Not null|| 
 |description|String(8*1024)|String value,max length=8K|textual description of the activity| optional|| 
 
 Table PersonMeal
