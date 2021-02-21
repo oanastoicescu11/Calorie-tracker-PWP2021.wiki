@@ -124,7 +124,6 @@ Table ActivityRecord
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |person_id|String(128)|Not null string value|Primary key and Foreign key on Person. |set (person_id, activity_id, timestamp) has to be unique|Person.id| 
 |activity_id|String(128)|Not null string value|Primary key and Foreign key on Activity. |set (person_id, activity_id, timestamp) has to be unique|Activity.id| 
 |duration|Integer|Positive Integer value|Duration of the conducted in Activity in seconds|Not Null, value >= 0|| 
@@ -132,13 +131,12 @@ Table ActivityRecord
 
 Table Activity
 
-Activity Entity model - different activities and their energy expenditure per hour.
+**Activity** entity: Models - different activities and their energy expenditure per hour.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|String(128)|Nullable=False|Primary key, String(128)|Unique||| 
-|intensity|Integer|Nullable=False|Energy expenditure of the conducted activity|energy in kcal/hour|
+|intensity|Integer|Positive Integer value|Energy expenditure of the conducted activity. Energy in kcal/hour|Not null|
 |name|String(128)|Nullable=False|Activity name(optional?)||| 
 |description|String(8*1024)|Nullable=True|textual description of the activity (optional)||| 
 
