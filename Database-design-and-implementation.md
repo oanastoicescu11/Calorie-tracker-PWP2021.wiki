@@ -118,15 +118,15 @@ Table Person
 |id|String(128)|unique String, max length=128|Primary key|Unique| 
 
 
-Table PersonActivity
+Table ActivityRecord
 
-PersonActivity Entity models maps each Person's conducted activity to the Person entities. N-to-M cardinality.
+**ActivityRecord** entity: Models maps each Person's conducted activity to the Person entities. N-to-M cardinality between Person and Activity.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|personID|String(128)|Nullable=False|Foreign key, String(128)||Person.id| 
-|activityID|String(128)|Nullable=False|Foreign key, String(128)||Activity.id|
+|person_id|String(128)|Not null string value|Primary key and Foreign key on Person. |set (person_id, activity_id, timestamp) has to be unique|Person.id| 
+|activity_id|String(128)|Not null string value|Primary key and Foreign key on Activity. |set (person_id, activity_id, timestamp) has to be unique|Activity.id| 
 |duration|Integer|Nullable=False|Duration of the conducted Activity|Duration in seconds|| 
 |timestamp|Date|Nullable=False|Start of the exercise|ISO formatted timestamp||
 
