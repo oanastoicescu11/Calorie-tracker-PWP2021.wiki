@@ -111,12 +111,11 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 Table Person
 
-Person Entity models different persons who's activity/calorie consumption/body weight is being tracked.
+**Person** entity: Models different persons who's activity/calorie consumption/body weight is being tracked.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|String(128)|Unique|Primary key, String(128)|| 
+|id|String(128)|unique String, max length=128|Primary key|Unique| 
 
 
 Table PersonActivity
