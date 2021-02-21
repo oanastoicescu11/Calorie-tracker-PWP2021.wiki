@@ -314,8 +314,12 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
+|Planning meeting|Oana Stoicescu|2 h|
+|Planning meeting|Juha Juutinen|2 h|
+|Planning meeting|Phong Ly Quoc|2 h|
+|Feedback meeting with Ivan + debriefing |Oana Stoicescu|0.75 h|
+|Feedback meeting with Ivan + debriefing |Juha Juutinen|0.75 h|
 |Meal and MealRecord models, documentation and tests|Oana Stoicescu|10 h| 
 |MealPortion, Activity table documentation|Oana Stoicescu|0.5 h| 
-|||| 
-|||| 
-|||| 
+|Schema (ERD)|Juha Juutinen|2.0 h|
+|Overall development + wiki updates |Juha Juutinen|12.5 h|
