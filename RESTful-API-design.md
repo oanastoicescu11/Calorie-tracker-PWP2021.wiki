@@ -125,9 +125,13 @@ You can get a maximum of 2.5 points after completing this section.
 |Activity item | /api/activities/{activity_id} | Activity|
 |Meal item | /api/meals/{meal_id} | Meal|
 |Portion item | /api/portions/{portion_id} | Portion |
-|Activity records by person| /api/persons/{person_id}/activities/ |All Activity records by Person |
-|Activity records by person of activity| /api/activities/{person_id}/activities/{activity_id}/ |Specific activity record by Person|
-
+|Activity records by Person| /api/persons/{person_id}/activities/ |All Activity records by Person |
+|Activity records by Activity| /api/activities/{activity_id}/ |All Activity records of Activity|
+|Activity records by Person of Activity| /api/persons/{person_id}/activities/{activity_id}/ |Specific activity record by Person|
+|Meal records by Person| /api/persons/{person_id}/meals/ |All Meal records by Person |
+|Meal records by Meal| /api/meals/{meal_id}/ |All Meal records of Meal |
+|Meal records by person of Meal| /api/persons/{person_id}/meals/{meal_id}/ |Specific meal record by Person|
+|Meals by Portion| /api/portions/{portion_id}/meals |All Meals containing Portion |
 
 
 :pencil2: *Draw here your state machine diagram*
