@@ -122,11 +122,11 @@ You can get a maximum of 2.5 points after completing this section.
 |Portions Collection   | /api/portions/  | Collection of portions |
 |Activities Collection   | /api/activities/  | Collection of activities |
 |Person item | /api/persons/{person_id} | Person |
-|Activity item | /api/persons/{activity_id} | Activity|
-|Meal item | /api/persons/{meal_id} | Meal|
-|Portion item | /api/persons/{portion_id} | Portion |
+|Activity item | /api/activities/{activity_id} | Activity|
+|Meal item | /api/meals/{meal_id} | Meal|
+|Portion item | /api/portions/{portion_id} | Portion |
 |Activity records by person| /api/persons/{person_id}/activities/ |All Activity records by Person |
-|Activity records by person of activity| /api/activities//{person_id}/activities/{activity_id}/ |Specific activity record by Person|
+|Activity records by person of activity| /api/activities/{person_id}/activities/{activity_id}/ |Specific activity record by Person|
 
 
 
