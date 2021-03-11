@@ -176,13 +176,21 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
-
-
+|Person collection|Retrieves a list of all persons|-|-|Creates new instance of Person|-| 
+|Meals Collection|Retrieves a list of all meals|-|-|Creates new instance of Meal|-|  
+|Activities Collection|Retrieves a list of all activities|-|-|Creates new instance of Activity|-|  
+|Portions Collection|Retrieves a list of all portions|-|-|Creates new instance of Portion|-| 
+|Person item|Retrieves a Person|Replaces an existing instance with a modified one|-|-| Deletes an instance of Person|  
+|Meal item| Retrieves a Meal|Replaces an existing instance with a modified one|-|-| Deletes an instance of Meal|    
+|Activity item| Retrieves an Activity |Replaces an existing instance with a modified one|-|-| Deletes an instance of Activity|   
+|Portion item| Retrieves a Portion |Replaces an existing instance with a modified one|-|-| Deletes an instance of Portion|    
+|Activity records by Person| Retrieves a list of all activity records by Person |-|-|Creates a new activity record for Person|-|    
+|Activity records by Activity|  Retrieves a list of all activity records containing Activity |-|-|-|-|    
+|Activity records by Person of Activity| Retrieves specific activity record by Person containing Activity |Replaces an existing instance with a modified one|-|-| Deletes the activity record by Person containing Activity |    
+|Meal records by Person| Retrieves a list of all meal records by Person |-|-|Creates a new meal record for Person|-|    
+|Meal records by Meal|  Retrieves a list of all meal records containing Meal|-|-|-|-|    
+|Meal records by Person of Meal| Retrieves specific meal record by Person containing Meal |Replaces an existing instance with a modified one|-|-| Deletes the Meal record by Person containing Meal |   
+|Meals by Portion | Retrieves a list of all Meals containing Portion |-|-|-|-| 
 
 ## API design
 
