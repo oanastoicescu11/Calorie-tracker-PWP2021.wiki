@@ -168,6 +168,7 @@ ___
 |Person collection|Retrieves a list of all persons|-|-|Creates new instance of Person|-| 
 |Meals Collection|Retrieves a list of all meals|-|-|Creates new instance of Meal|-|  
 |Activities Collection|Retrieves a list of all activities|-|-|Creates new instance of Activity|-|  
+|ActivityRecords Collection|Retrieves a list of all activity records|-|-|-|-|  
 |Portions Collection|Retrieves a list of all portions|-|-|Creates new instance of Portion|-| 
 |Person item|Retrieves a Person|Replaces an existing instance with a modified one|-|-| Deletes an instance of Person|  
 |Meal item| Retrieves a Meal|Replaces an existing instance with a modified one|-|-| Deletes an instance of Meal|    
