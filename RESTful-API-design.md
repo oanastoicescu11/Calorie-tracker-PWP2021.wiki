@@ -313,6 +313,7 @@ You can get a maximum of 8.0 points in this section:
 | Feedback meeting with Ivan + debriefing        | Oana | 1h |
 | Feedback meeting with Ivan + debriefing        | Juha | 1h |
 | Feedback meeting with Ivan + debriefing        | Phong | 1h |
+| API design + related research | Juha | 4h |
 | API State Diagram |Juha | 7h |
 | Apiary | Juha | 8h | 
 | Wiki + random | Juha | 1.5h | 
