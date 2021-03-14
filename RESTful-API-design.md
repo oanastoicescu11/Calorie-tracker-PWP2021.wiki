@@ -308,7 +308,11 @@ You can get a maximum of 8.0 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+| PM | Oana |3h |
+| PM | Juha |3h |
+| Feedback meeting with Ivan + debriefing        | Oana | 1h |
+| Feedback meeting with Ivan + debriefing        | Juha | 1h |
+| Feedback meeting with Ivan + debriefing        | Phong | 1h |
+| API State Diagram |Juha | 7h |
+| Apiary | Juha | 8h | 
+
