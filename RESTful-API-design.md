@@ -109,14 +109,14 @@ You can get a maximum of 2.5 points after completing this section.
 |Person collection     | /api/persons/| Collection of persons|
 |Meals Collection      | /api/meals/  | Collection of meals  |
 |Portions Collection   | /api/portions/  | Collection of portions |
-|Activities Collection   | /api/activities/  | Collection of activities |
+|Activity Collection   | /api/activities/  | Collection of activities |
+|ActivityRecords Collection   | /api/activityrecords/  | Collection of activityrecords |
 |Person item | /api/persons/{person_id} | Person |
 |Activity item | /api/activities/{activity_id} | Activity|
 |Meal item | /api/meals/{meal_id} | Meal|
 |Portion item | /api/portions/{portion_id} | Portion |
-|Activity records by Person| /api/persons/{person_id}/activities/ |All Activity records by Person |
-|Activity records by Activity| /api/activities/{activity_id}/ |All Activity records of Activity|
-|Activity records by Person of Activity| /api/persons/{person_id}/activities/{activity_id}/ |Specific activity record by Person|
+|Activity records by Person| /api/persons/{person_id}/activityrecords/ |All Activity records by Person |
+|ActivityRecord item| /api/activityrecords/{activityrecord_id}/ | ActivityRecord |
 |Meal records by Person| /api/persons/{person_id}/meals/ |All Meal records by Person |
 |Meal records by Meal| /api/meals/{meal_id}/ |All Meal records of Meal |
 |Meal records by person of Meal| /api/persons/{person_id}/meals/{meal_id}/ |Specific meal record by Person|
