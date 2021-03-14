@@ -123,7 +123,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Meals by Portion| /api/portions/{portion_id}/meals |All Meals containing Portion |
 
 
-<img src="diagrams/pwp-api-state-diagram.png"></img>
+<img src="diagrams/pwp-api-state-diagram-1.png"></img>
 
 
 
