@@ -174,7 +174,6 @@ ___
 |Activity item| Retrieves an Activity |Replaces an existing instance with a modified one|-|-| Deletes an instance of Activity|   
 |Portion item| Retrieves a Portion |Replaces an existing instance with a modified one|-|-| Deletes an instance of Portion|    
 |Activity records by Person| Retrieves a list of all activity records by Person |-|-|Creates a new activity record for Person|-|    
-|Activity records by Activity|  Retrieves a list of all activity records containing Activity |-|-|-|-|    
 |Activity records by Person of Activity| Retrieves specific activity record by Person containing Activity |Replaces an existing instance with a modified one|-|-| Deletes the activity record by Person containing Activity |    
 |Meal records by Person| Retrieves a list of all meal records by Person |-|-|Creates a new meal record for Person|-|    
 |Meal records by Meal|  Retrieves a list of all meal records containing Meal|-|-|-|-|    
