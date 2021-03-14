@@ -78,15 +78,6 @@ You can get a maximum of 25 points after completing this section. More detailed 
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
 </summary>
 
-<bloquote>
-<ol>
-<li>Fill the table below with a description of the API resources</li>
-<li>Include a state diagram of your application, in which each resource is a state. Describe also the state transitions. To build this diagram you should reuse the diagram created in DL1. You can use online tools such as <a href="https://www.draw.io/">draw.io or <a href="https://www.lucidchart.com/">lucidchart</a> to create the diagrams. You have an example in the following image</li>
-</ol>
-<img src="diagrams/pwp-api-state-diagram.png"></img>
-
-
-</bloquote>
 
 </details>
 
@@ -113,8 +104,6 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-:pencil2: *This table might serve you as a guide*
-
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |Person collection     | /api/persons/| Collection of persons|
@@ -134,7 +123,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Meals by Portion| /api/portions/{portion_id}/meals |All Meals containing Portion |
 
 
-:pencil2: *Draw here your state machine diagram*
+<img src="diagrams/pwp-api-state-diagram.png"></img>
 
 
 
