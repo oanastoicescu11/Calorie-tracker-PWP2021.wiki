@@ -341,7 +341,7 @@ You can get a maximum of 8.0 points in this section:
 | API design + related research | Oana | 2h |
 | API State Diagram |Juha | 7h |
 | Apiary | Juha | 8h | 
-| Apiary | Oana | 9h | 
+| Apiary | Oana | 10h | 
 | Wiki + random | Juha | 2.0h |
 | Wiki resource tables | Oana | 2.0h |
 
