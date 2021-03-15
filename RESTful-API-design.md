@@ -258,10 +258,6 @@ https://pwp2021calorie.docs.apiary.io/#
 ## REST conformance
 
 ---
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
 
 Addressability 
 
