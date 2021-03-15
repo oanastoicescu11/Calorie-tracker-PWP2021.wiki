@@ -117,6 +117,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Portion item | /api/portions/{portion_id} | Portion |
 |Activity records by Person| /api/persons/{person_id}/activityrecords/ |All Activity records by Person |
 |ActivityRecord item| /api/activityrecords/{activityrecord_id}/ | ActivityRecord |
+|MealRecord item| /api/mealrecords/{mealrecord_id}/ | ActivityRecord |
 |Meal records by Person| /api/persons/{person_id}/meals/ |All Meal records by Person |
 |Meals by Portion| /api/portions/{portion_id}/meals |All Meals containing Portion |
 
@@ -171,7 +172,8 @@ ___
 |Person item|Retrieves a Person|Replaces an existing instance with a modified one|-|-| Deletes an instance of Person|  
 |Meal item| Retrieves a Meal|Replaces an existing instance with a modified one|-|-| Deletes an instance of Meal|    
 |Activity item| Retrieves an Activity |Replaces an existing instance with a modified one|-|-| Deletes an instance of Activity|   
-|ActivityRecord item| Retrieves an ActivityRecord |Replaces an existing instance with a modified one|-|-| Deletes an instance of ActivityRecord|   
+|ActivityRecord item| Retrieves an ActivityRecord |Replaces an existing instance with a modified one|-|-| Deletes an instance of ActivityRecord| 
+|MealRecord item| Retrieves a MealRecord |Replaces an existing instance with a modified one|-|-| Deletes an instance of MealRecord|     
 |Portion item| Retrieves a Portion |Replaces an existing instance with a modified one|-|-| Deletes an instance of Portion|    
 |Activity records by Person| Retrieves a list of all activity records by Person |-|-|Creates a new activity record for Person|-|    
 |Meal records by Person| Retrieves a list of all meal records by Person |-|-|Creates a new meal record for Person|-|    
