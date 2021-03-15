@@ -179,6 +179,8 @@ ___
 |Activity records by Person| Retrieves a list of all activity records by Person |-|-|Creates a new activity record for Person|-|    
 |Meal records by Person| Retrieves a list of all meal records by Person |-|-|Creates a new meal record for Person|-|    
 |Meals by Portion | Retrieves a list of all Meals containing Portion |-|-|-|-| 
+|Portions of Meal| Retrieves a list of all Portions in Meal |-|-|-|-| 
+
 
 ## API design
 
