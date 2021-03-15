@@ -116,6 +116,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Meal item | /api/meals/{meal_id} | Meal|
 |Portion item | /api/portions/{portion_id} | Portion |
 |Activity records by Person| /api/persons/{person_id}/activityrecords/ |All Activity records by Person |
+|Activity records by Activity| /api/activities/{activity_id}/activityrecords/ |All Activity records by Activity|
 |ActivityRecord item| /api/activityrecords/{activityrecord_id}/ | ActivityRecord |
 |Meal records by Person| /api/persons/{person_id}/meals/ |All Meal records by Person |
 |Meal records by Meal| /api/meals/{meal_id}/ |All Meal records of Meal |
