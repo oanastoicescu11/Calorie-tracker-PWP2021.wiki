@@ -140,9 +140,9 @@ Table Activity
 |name|String(128)|String value,max length=128|Activity name|Not null|| 
 |description|String(8*1024)|String value,max length=8K|textual description of the activity| optional|| 
 
-Table PersonMeal
+Table MealRecord
 
-PersonMeal Entity models maps each Person's consumed meal to the Person entities. N-to-M cardinality.
+Mealrecord Entity models maps each Person's consumed meal to the Person entities. N-to-M cardinality.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
