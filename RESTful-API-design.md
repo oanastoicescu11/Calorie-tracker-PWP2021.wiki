@@ -263,10 +263,35 @@ https://pwp2021calorie.docs.apiary.io/#
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
 </summary>
 
-<bloquote>
-Explain briefly how your API meets REST principles. Focus specially in the four principles: <strong>Addressability, Uniform interface, Connectedness, Statlessness</strong>
+Addressability 
 
-</bloquote>
+All the endpoints can be accessed if the URL is know from the past. With only exception of
+changed ID the ULR can be changed. For example Activity with id 'running' would be changed
+with PUT request to 'running-fast', the URL would change from /activities/running to  
+/activities-running fast. 
+
+REST principles
+
+All the endpoint are stateless. DELETE, GET and PUT are always idempotent with only exception
+of the changed ID explained in the 'Addressability' section. POST can be only called for 
+collection resources.               
+
+Uniform interface 
+
+HTTP GET, PUT, POST, DELETE are the only accessing methods used. All necessary parameters
+are consistent, id defines also the URL of an Resource.
+
+Connectedness
+
+All the Resources are connected with MASON @Controls or Collection-patterns. All the
+Resource representations include available actions as URLs.
+
+Statelessness
+
+The API does not store any state. Impotence was already described in the "REST principles'
+paragraph of this section. 
+
+
 
 </details>
 
@@ -316,5 +341,5 @@ You can get a maximum of 8.0 points in this section:
 | API design + related research | Juha | 4h |
 | API State Diagram |Juha | 7h |
 | Apiary | Juha | 8h | 
-| Wiki + random | Juha | 1.5h | 
+| Wiki + random | Juha | 2.0h |
 
