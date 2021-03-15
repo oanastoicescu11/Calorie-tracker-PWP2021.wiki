@@ -118,7 +118,6 @@ You can get a maximum of 2.5 points after completing this section.
 |Activity records by Person| /api/persons/{person_id}/activityrecords/ |All Activity records by Person |
 |ActivityRecord item| /api/activityrecords/{activityrecord_id}/ | ActivityRecord |
 |Meal records by Person| /api/persons/{person_id}/meals/ |All Meal records by Person |
-|Meal records by person of Meal| /api/persons/{person_id}/meals/{meal_id}/ |Specific meal record by Person|
 |Meals by Portion| /api/portions/{portion_id}/meals |All Meals containing Portion |
 
 
@@ -176,7 +175,6 @@ ___
 |Portion item| Retrieves a Portion |Replaces an existing instance with a modified one|-|-| Deletes an instance of Portion|    
 |Activity records by Person| Retrieves a list of all activity records by Person |-|-|Creates a new activity record for Person|-|    
 |Meal records by Person| Retrieves a list of all meal records by Person |-|-|Creates a new meal record for Person|-|    
-|Meal records by Person of Meal| Retrieves specific meal record by Person containing Meal |Replaces an existing instance with a modified one|-|-| Deletes the Meal record by Person containing Meal |   
 |Meals by Portion | Retrieves a list of all Meals containing Portion |-|-|-|-| 
 
 ## API design
