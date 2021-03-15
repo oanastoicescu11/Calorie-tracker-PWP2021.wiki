@@ -119,7 +119,8 @@ You can get a maximum of 2.5 points after completing this section.
 |ActivityRecord item| /api/activityrecords/{activityrecord_id}/ | ActivityRecord |
 |MealRecord item| /api/mealrecords/{mealrecord_id}/ | ActivityRecord |
 |Meal records by Person| /api/persons/{person_id}/meals/ |All Meal records by Person |
-|Meals by Portion| /api/meals/{meal_id}/portion_id |All Meals containing Portion |
+|Meals by Portion| /api/portions/{portion_id}/meals|All Meals containing Portion |
+|Portions of Meal| /api/meals/{meal_id}/portions |All Portions contained in Meal |
 
 
 <img src="diagrams/pwp-api-state-diagram-1.png"></img>
