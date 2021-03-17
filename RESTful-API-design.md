@@ -120,7 +120,7 @@ You can get a maximum of 2.5 points after completing this section.
 |MealRecord item| /api/mealrecords/{mealrecord_id}/ | ActivityRecord |
 |Meal records by Person| /api/persons/{person_id}/meals/ |All Meal records by Person |
 |MealPortion item| /api/mealporiton/{mealportion_id}/ | MealPortion that shows quantity of portion in a meal |
-|Meals by Portion| /api/portions/{portion_id}/mealportions|All Meals containing Portion |
+|Meals by Portion| /api/meals/?portionFilter=portion_id |All Meals containing Portion |
 |Portions of Meal| /api/meals/{meal_id}/mealportions|All Portions contained in Meal |
 
 
@@ -180,7 +180,7 @@ ___
 |Activity records by Person| Retrieves a list of all activity records by Person |-|-|Creates a new activity record for Person|-|    
 |Meal records by Person| Retrieves a list of all meal records by Person |-|-|Creates a new meal record for Person|-|    
 |MealPortion item| Retrieves a MealPortion |Replaces an existing instance with a modified one|-|-| Deletes an instance of MealPortion|    
-|Meals by Portion | Retrieves a list of all MealPortions containing Portion |-|-|-|-| 
+|Meals by Portion | Retrieves a list of all Meals containing Portion |-|-|-|-| 
 |Portions of Meal| Retrieves a list of all MealPortions in Meal |-|-|-|-| 
 
 
