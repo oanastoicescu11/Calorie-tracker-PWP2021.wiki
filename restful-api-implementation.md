@@ -79,7 +79,9 @@ A list of all implemented resources. Consider that not all resources that you ha
 |Person item|Retrieves a Person|Replaces an existing instance with a modified one|-|-| Deletes an instance of Person|  
 |Meal item| Retrieves a Meal|Replaces an existing instance with a modified one|-|-| Deletes an instance of Meal|    
 |MealRecord item| Retrieves a MealRecord |Replaces an existing instance with a modified one|-|-| Deletes an instance of MealRecord|     
-|Meal records by Person| Retrieves a list of all meal records by Person |-|-|Creates a new meal record for Person|-|    
+|Meal records by Person| Retrieves a list of all meal records by Person |-|-|-|-|    
+|Meal records Collection|Retrieves a list of all meal records|-|-|Creates new MealRecord|-|  
+
 
 ## Resources implementation
 <details>
