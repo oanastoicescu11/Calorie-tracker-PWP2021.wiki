@@ -71,11 +71,7 @@ A list of all implemented resources. Consider that not all resources that you ha
 </details>
 
 ---
-
-
-
-:pencil2: *Write here your text*
-
+###Implemented Resources:
 
 
 ## Resources implementation
