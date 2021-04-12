@@ -71,7 +71,7 @@ A list of all implemented resources. Consider that not all resources that you ha
 </details>
 
 ---
-###Implemented Resources:
+
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |Person collection|Retrieves a list of all persons|-|-|Creates new instance of Person|-| 
