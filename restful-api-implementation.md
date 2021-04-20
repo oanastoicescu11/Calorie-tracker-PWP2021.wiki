@@ -76,11 +76,15 @@ A list of all implemented resources. Consider that not all resources that you ha
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |Person collection|Retrieves a list of all persons|-|-|Creates new instance of Person|-| 
 |Meals Collection|Retrieves a list of all meals|-|-|Creates new instance of Meal|-|  
+|Portions Collection|Retrieves a list of all portions|-|-|Creates new instance of Portion|-|  
 |Person item|Retrieves a Person|Replaces an existing instance with a modified one|-|-| Deletes an instance of Person|  
 |Meal item| Retrieves a Meal|Replaces an existing instance with a modified one|-|-| Deletes an instance of Meal|    
+|Portion item| Retrieves a Portion|Replaces an existing instance with a modified one|-|-| Deletes an instance of Portion|    
 |MealRecord item| Retrieves a MealRecord |Replaces an existing instance with a modified one|-|-| Deletes an instance of MealRecord|     
 |Meal records by Person| Retrieves a list of all meal records by Person |-|-|-|-|    
 |Meal records Collection|Retrieves a list of all meal records|-|-|Creates new MealRecord|-|  
+|MealPortion item| Retrieves a MealPortion |Replaces an existing instance with a modified one|-|-| Deletes an instance of MealPortion|     
+
 
 
 ## Resources implementation
