@@ -210,9 +210,9 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Implementation|Juha|27 h| 
+|Implementation|Oana|27 h| 
+|Wiki and docs|Juha|3 h| 
+|Wiki and docs|Oana|3 h| 
 
 
