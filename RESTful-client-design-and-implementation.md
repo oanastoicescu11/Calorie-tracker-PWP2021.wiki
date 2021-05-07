@@ -275,8 +275,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Implementation|Juha| 25 h| 
+|Design and implementation|Oana|20 h| 
 |||| 
 |||| 
 |||| 
