@@ -118,7 +118,7 @@ You can get a maximum of 2.0 points in this section:
 
 <img src="diagrams/use-case.png"></img>
 
-The scope of this client is to provide a simple nutrition tracking application. It serves also as a meal planner. The user is able to log various portions(foods) and create meals. The user is able to record the meals consumed, and the client application will display summary nutrition data, daily averages etc.
+The scope of this client is to provide a simple nutrition tracking application. It serves also as a meal planner. The user is able to log various portions(foods) and meals, and save them in the database. The user has access to portions and meals in the database, and can browse meals and portions created by other users too. The user is able to create meal records, by choosing meals from the database. The client application will display summary nutrition data, daily averages etc.
 
 ## Client design
 ### GUI layout
