@@ -83,6 +83,14 @@ just try to implement everything :).
 UI is pretty basic and doesn't cover the whole use case, it could be improved.
 I don't have any other ideas for improvement, everything in this project was all new to me.
 
+//
+CLIENT
+Our API was designed from the beginning to be an API for other systems to utilize. We made decisions such as not having personal details other than ID, or any authentication for the API. All this is planned to be handled by the client system. The client app, therefore, is a bit out of the context of the purpose of the API. For making the client better, authentication should be implemented first. Then a real purpose with business-focused use-cases should be defined and plan the changes for the client accordingly. ReactJS as client tech will do the job and will scale in all needs there shall be.
+
+API
+The hypermedia controls of the API are still upcoming, even we got some of them in place and also unit-tested, the full benefit from them can be utilized only when everything is in place and no hard routes are needed anymore. That would be the most important improvement for the current scope of the API.
+
+We did implement a Docker deployment for the API. However if this would be an API to be deployed into a production environment, a lot of improvements on cloud-related attributes are needed. Monitoring, backing-up, fault tolerance, etc. are just a few things to consider before going into production. Maybe I'd focus on the mentioned things first.
 
 ## Lessons learnt
 
@@ -128,6 +136,14 @@ I would have researched some debugging strategies before starting to debug. I wo
 
 Everything was new. Learned what is an API, how to design it, how to document, the Flask framework, SQLalchemy, ORM, version control, etc.
 
+//
+I think it would have been beneficial to start the client implementation a bit earlier in the project. However, we were quite tied to the steps described in the DL phases so the client implementation was the last step.
+
+Reactjs and learning of JS on the fly were overkill. We spent a lot of time choosing the frontend tech and defaulted to Reactjs due to a huge amount of online resources available. Still, we should have chosen something simple.
+
+The only real change I'd do from the project management perspective is to try to finalize each phase even more than what we managed before the deliveries.
+
+In the next round, I'd focus even more on the navigation of the API. The State Diagram approach worked very very well, even though it requires a lot of effort to finalize into something that can be implemented.
 
 ## Comments about the project
 
@@ -170,6 +186,11 @@ Oana: Easiest part was the use of python and SQLite.
 Difficult was everything. Especially challenging was debugging and testing the API. 
 The front-end part was a bit too much for me, as I never used Javascript or React before. Did not feel like I am able to contribute anything there.
 
+//
+Quite a lot of issues with learning Framework specific things. Such as how to set Accept-Origin headers with Flask or how to initialize SQLAlchemy DB without facing an issue of an Application not present. Reactjs was a bit of an overkill. Early in the beginning, the SQLAlchemy models were challenging and if they would not have been set in the exercises we would have skipped the ORM altogether and implement a SQL-based solution instead.
+
+The easiest part was unit testing, as it was presented very well in the course examples.
+
 ## Comments about the course
 
 ---
@@ -211,11 +232,15 @@ Oana: Exercises were very time consuming(for me at least, I don't know if they s
 The exercise content is good. 
 The project is good. Everything is good.
 
+//
+The content was challenging enough to force everyone to learn something. The exercises were awesome! I loved the concept even
+though some of the content was a bit manual work. Sometimes the scope of the project was quite a lot for two persons to handle as one of the team members dropped out. Maybe the workload would have been easier for a full team. I'd recommend a smaller scope to be delivered (exact limitations for min & max) and focus on the quality. Less is more. Overall in the Uni, I'd like to see more focus on the code structure and quality than the resulted features in code deliverables.
+
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Analysis|Juha|1.5 h| 
+|Analysis|Oana|? h| 
 |||| 
 |||| 
 |||| 
