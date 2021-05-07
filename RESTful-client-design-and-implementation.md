@@ -195,7 +195,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Add your diagrams here*
 
-<img src="diagrams/ui-diagram.png"></img>
+<img src="diagrams/site-map.png"></img>
 ## Client implementation
 
 ---
