@@ -95,10 +95,6 @@ I don't have any other ideas for improvement, everything in this project was all
 <bloquote>
 Discuss in this section the things that you would have done differently if you started the project after this course ends.
 
-Oana: From the work perspective I would have reserved more time and started each task earlier,
-I would have studies the RESTFUL principles to gain a better understanding before starting the project.
-I would have researched some debugging strategies before starting to debug. I would have done more javascript tutorials and learn about front-end.
-
 
 </bloquote>
 
@@ -125,7 +121,12 @@ I would have researched some debugging strategies before starting to debug. I wo
 
 
 :pencil2: *Write here your text*
-Oana: Everything was new. Learned what is an API, how to design it, how to document, the Flask framework, SQLalchemy, ORM, version control, etc.
+
+Oana: From the work perspective I would have reserved more time and started each task earlier,
+I would have studies the RESTFUL principles to gain a better understanding before starting the project.
+I would have researched some debugging strategies before starting to debug. I would have done more javascript tutorials and learn about front-end.
+
+Everything was new. Learned what is an API, how to design it, how to document, the Flask framework, SQLalchemy, ORM, version control, etc.
 
 
 ## Comments about the project
