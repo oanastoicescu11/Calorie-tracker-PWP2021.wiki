@@ -78,6 +78,10 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
+Oana: We designed many functionalities that ended up not being implemented, like the activity records. Either we should have narrowed the scope for this course or 
+just try to implement everything :).
+UI is pretty basic and doesn't cover the whole use case, it could be improved.
+I don't have any other ideas for improvement, everything in this project was all new to me.
 
 
 ## Lessons learnt
@@ -90,6 +94,11 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 <bloquote>
 Discuss in this section the things that you would have done differently if you started the project after this course ends.
+
+Oana: From the work perspective I would have reserved more time and started each task earlier,
+I would have studies the RESTFUL principles to gain a better understanding before starting the project.
+I would have researched some debugging strategies before starting to debug. I would have done more javascript tutorials and learn about front-end.
+
 
 </bloquote>
 
@@ -116,7 +125,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 :pencil2: *Write here your text*
-
+Oana: Everything was new. Learned what is an API, how to design it, how to document, the Flask framework, SQLalchemy, ORM, version control, etc.
 
 
 ## Comments about the project
@@ -156,7 +165,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
-
+Oana: Easiest part was the use of python and SQLite.
+Difficult was everything. Especially challenging was debugging and testing the API. 
+The front-end part was a bit too much for me, as I never used Javascript or React before. Did not feel like I am able to contribute anything there.
 
 ## Comments about the course
 
@@ -194,6 +205,10 @@ Make sincere comments about the course. How this course could be improved? What 
 
 :pencil2: *Write here your text*
 
+
+Oana: Exercises were very time consuming(for me at least, I don't know if they should be changed). 
+The exercise content is good. 
+The project is good. Everything is good.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
