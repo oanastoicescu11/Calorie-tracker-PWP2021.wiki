@@ -118,7 +118,7 @@ You can get a maximum of 2.0 points in this section:
 
 <img src="diagrams/use-case.png"></img>
 
-
+The scope of this client is to provide a simple nutrition tracking application. It serves also as a meal planner. The user is able to log various portions(foods) and create meals. The user is able to record the meals consumed, and the client application will display summary nutrition data, daily averages etc.
 
 ## Client design
 ### GUI layout
@@ -156,6 +156,7 @@ You can get a maximum of 1.5 points in this section:
 ---
 
 :pencil2: *Add your diagrams here*
+<img src="diagrams/ui-diagram.png"></img>
 
 ### Screen workflow
 
@@ -194,6 +195,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Add your diagrams here*
 
+<img src="diagrams/ui-diagram.png"></img>
 ## Client implementation
 
 ---
