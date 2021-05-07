@@ -116,6 +116,8 @@ You can get a maximum of 2.0 points in this section:
 
 :pencil2: *Write here your text*
 
+<img src="diagrams/use-case.png"></img>
+
 
 
 ## Client design
