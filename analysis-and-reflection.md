@@ -79,8 +79,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 :pencil2: *Write here your text*
 
 Oana: We designed many functionalities that ended up not being implemented, like the activity records. Either we should have narrowed the scope for this course or 
-just try to implement everything :).
-UI is pretty basic and doesn't cover the whole use case, it could be improved.
+just try to implement everything.
+UI is pretty basic and the client doesn't cover the whole use case, it could be improved.
 I don't have any other ideas for improvement, everything in this project was all new to me.
 
 //
@@ -132,7 +132,7 @@ Discuss in this section the things that you would have done differently if you s
 
 Oana: From the work perspective I would have reserved more time and started each task earlier,
 I would have studies the RESTFUL principles to gain a better understanding before starting the project.
-I would have researched some debugging strategies before starting to debug. I would have done more javascript tutorials and learn about front-end.
+I would have researched some debugging strategies before starting to debug. I would have done more Reactjs tutorials and learn about front-end.
 
 Everything was new. Learned what is an API, how to design it, how to document, the Flask framework, SQLalchemy, ORM, version control, etc.
 
@@ -182,9 +182,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
-Oana: Easiest part was the use of python and SQLite.
-Difficult was everything. Especially challenging was debugging and testing the API. 
-The front-end part was a bit too much for me, as I never used Javascript or React before. Did not feel like I am able to contribute anything there.
+Oana: Easiest part was the use of python and Flask.
+Difficult was everything. Especially challenging was debugging and testing. 
+The front-end part was a bit too much for me, as I never used JS or React before. Did not feel like I am able to contribute anything there.
 
 //
 Quite a lot of issues with learning Framework specific things. Such as how to set Accept-Origin headers with Flask or how to initialize SQLAlchemy DB without facing an issue of an Application not present. Reactjs was a bit of an overkill. Early in the beginning, the SQLAlchemy models were challenging and if they would not have been set in the exercises we would have skipped the ORM altogether and implement a SQL-based solution instead.
@@ -240,7 +240,7 @@ though some of the content was a bit manual work. Sometimes the scope of the pro
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Analysis|Juha|1.5 h| 
-|Analysis|Oana|? h| 
+|Analysis|Oana|1 h| 
 |||| 
 |||| 
 |||| 
